@@ -48,6 +48,7 @@ export default function MyBookingsView() {
       setConfirmTarget(null);
     } catch (err) {
       setError(err.message);
+      setConfirmTarget(null);
     } finally {
       setCancelling(false);
     }
@@ -85,7 +86,10 @@ export default function MyBookingsView() {
                     <button
                       type="button"
                       className="btn-cancel"
-                      onClick={() => setConfirmTarget(booking)}
+                      onClick={() => {
+                        setError('');
+                        setConfirmTarget(booking);
+                      }}
                     >
                       Hủy lịch
                     </button>

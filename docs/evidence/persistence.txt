@@ -1,0 +1,1 @@
+PASS: existing booking remains available after reopening the SQLite database.

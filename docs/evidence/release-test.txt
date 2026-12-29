@@ -1,0 +1,24 @@
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (607.3065ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (17.061ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (43.1074ms)
+✔ hai lịch liền kề đều được nhận (51.0768ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (84.0993ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (29.79ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (90.3682ms)
+✔ hủy lịch không tồn tại trả 404 (13.5528ms)
+✔ từ chối hủy lịch đã bắt đầu và giữ nguyên trạng thái (627.1052ms)
+✔ từ chối hủy tại đúng giờ bắt đầu (75.1174ms)
+✔ từ chối hủy lần hai một lịch tương lai (144.2405ms)
+✔ không hủy các buổi còn lại khi buổi được chọn đã hủy (121.7532ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1357.7881
