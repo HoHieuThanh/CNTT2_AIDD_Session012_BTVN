@@ -1,0 +1,62 @@
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (612.5759ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (19.703ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (50.4984ms)
+✔ hai lịch liền kề đều được nhận (64.3152ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (60.8671ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (24.7192ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (98.2967ms)
+✔ hủy lịch không tồn tại trả 404 (9.6563ms)
+✔ từ chối hủy lịch đã bắt đầu và giữ nguyên trạng thái (598.1756ms)
+✔ từ chối hủy tại đúng giờ bắt đầu (73.138ms)
+✖ từ chối hủy lần hai một lịch tương lai (97.2454ms)
+✖ không hủy các buổi còn lại khi buổi được chọn đã hủy (108.1272ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 10
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1301.5728
+
+✖ failing tests:
+
+test at tests\booking-cancellation.test.js:35:1
+✖ từ chối hủy lần hai một lịch tương lai (97.2454ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/ACER/Documents/AIDriven/BTTH/meeting-room-booking/tests/booking-cancellation.test.js:44:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\booking-cancellation.test.js:49:1
+✖ không hủy các buổi còn lại khi buổi được chọn đã hủy (108.1272ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/ACER/Documents/AIDriven/BTTH/meeting-room-booking/tests/booking-cancellation.test.js:61:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
