@@ -1,0 +1,62 @@
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (509.9654ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (18.1113ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (52.8478ms)
+✔ hai lịch liền kề đều được nhận (59.4762ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (61.2593ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (33.3458ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (90.1682ms)
+✔ hủy lịch không tồn tại trả 404 (8.772ms)
+✖ từ chối hủy lịch đã bắt đầu và giữ nguyên trạng thái (536.8319ms)
+✖ từ chối hủy tại đúng giờ bắt đầu (70.4225ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 8
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1174.3058
+
+✖ failing tests:
+
+test at tests\booking-cancellation.test.js:23:1
+✖ từ chối hủy lịch đã bắt đầu và giữ nguyên trạng thái (536.8319ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at assertStartedBookingCannotBeCancelled (file:///C:/Users/ACER/Documents/AIDriven/BTTH/meeting-room-booking/tests/booking-cancellation.test.js:17:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async TestContext.<anonymous> (file:///C:/Users/ACER/Documents/AIDriven/BTTH/meeting-room-booking/tests/booking-cancellation.test.js:24:3)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\booking-cancellation.test.js:29:1
+✖ từ chối hủy tại đúng giờ bắt đầu (70.4225ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at assertStartedBookingCannotBeCancelled (file:///C:/Users/ACER/Documents/AIDriven/BTTH/meeting-room-booking/tests/booking-cancellation.test.js:17:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async TestContext.<anonymous> (file:///C:/Users/ACER/Documents/AIDriven/BTTH/meeting-room-booking/tests/booking-cancellation.test.js:30:3)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
