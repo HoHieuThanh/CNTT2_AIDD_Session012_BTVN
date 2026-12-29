@@ -20,13 +20,13 @@
 
 | Tiêu chí | Tại máy | Trên mạng |
 |---|---|---|
-| Hủy lịch tương lai và mở lại khung giờ | Chưa xác minh bằng thao tác UI | Chưa triển khai |
-| Từ chối lịch đã bắt đầu | Chưa xác minh bằng thao tác UI | Chưa triển khai |
-| Từ chối hủy lần hai | API đã kiểm tra, UI chưa xác minh | Chưa triển khai |
-| Hủy chuỗi và từ chối yêu cầu lặp | API đã kiểm tra, UI chưa xác minh | Chưa triển khai |
-| Quay lại hộp thoại, tải lại | Chưa xác minh bằng thao tác UI | Chưa triển khai |
+| Hủy lịch tương lai và mở lại khung giờ | Đã hủy, đặt lại cùng giờ thành công | Chưa triển khai |
+| Từ chối lịch đã bắt đầu | Hiện thông báo đã bắt đầu, thẻ vẫn Đã đặt | Chưa triển khai |
+| Từ chối hủy lần hai | Đã bấm hủy từ phiên danh sách cũ, hiện Lịch đã hủy | Chưa triển khai |
+| Hủy chuỗi và từ chối yêu cầu lặp | Hủy từ buổi hai, buổi một giữ Đã đặt, buổi hai và ba Đã hủy | Chưa triển khai |
+| Quay lại hộp thoại, tải lại | Quay lại giữ Đã đặt; tải lại giữ lịch cũ và thẻ Đã hủy không có nút hủy | Chưa triển khai |
 
-Máy chủ đã chạy tại cổng 5191 và build thành công. Trình duyệt trong ứng dụng không kết nối được localhost. Công cụ điều khiển Cốc Cốc dừng vì chưa hỗ trợ áp dụng chính sách URL trên trình duyệt Windows này. Cần thực hiện các thao tác UI trên máy người dùng để hoàn tất bảng kiểm.
+Đã kiểm tra trực tiếp trên trình duyệt tại localhost:5191 ngày 29/12/2026. Hai lịch mẫu Họp nhóm tuần và Demo cho khách vẫn còn sau khi tải lại. Đã tạo lịch thử, hủy, đặt lại khung giờ bằng chuỗi ba buổi và hủy các buổi thử. Các thẻ đã hủy không còn nút Hủy lịch. Các bản ghi thử được giữ ở trạng thái Đã hủy.
 
 ## Dữ liệu 0.1
 
