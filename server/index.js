@@ -193,8 +193,12 @@ createServer(async (request, response) => {
       if (parsed?.scope === 'following') scope = 'following';
     }
 
-    const existing = db.prepare('SELECT id, status, series_id AS seriesId, date FROM bookings WHERE id = ?').get(bookingId);
+    const existing = db.prepare('SELECT id, status, series_id AS seriesId, date, start_time AS startTime FROM bookings WHERE id = ?').get(bookingId);
     if (!existing) return send(response, 404, {error: 'Không tìm thấy lịch đặt'});
+
+    const now = process.env.BOOKING_NOW ? new Date(process.env.BOOKING_NOW) : new Date();
+    const startsAt = new Date(existing.date + 'T' + existing.startTime + ':00+07:00');
+    if (now >= startsAt) return send(response, 409, {error: 'Không thể hủy lịch đã bắt đầu'});
 
     let cancelledIds = [];
     if (scope === 'following' && existing.seriesId) {
@@ -230,3 +234,5 @@ createServer(async (request, response) => {
   }
   return send(response, 404, {error: 'Không tìm thấy'});
 }).listen(port, () => console.log(`App listening on port ${port}`));
+
+
