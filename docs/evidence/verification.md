@@ -28,6 +28,8 @@
 
 Đã kiểm tra trực tiếp trên trình duyệt tại localhost:5191 ngày 29/12/2026. Hai lịch mẫu Họp nhóm tuần và Demo cho khách vẫn còn sau khi tải lại. Đã tạo lịch thử, hủy, đặt lại khung giờ bằng chuỗi ba buổi và hủy các buổi thử. Các thẻ đã hủy không còn nút Hủy lịch. Các bản ghi thử được giữ ở trạng thái Đã hủy.
 
+Xem [ảnh kiểm thử giao diện](screenshots/README.md).
+
 ## Dữ liệu 0.1
 
 `node scripts/verify-persistence.js` xác nhận bản ghi có sẵn trong SQLite vẫn đọc được sau khi đóng và mở lại cơ sở dữ liệu. Schema và mã khởi tạo cơ sở dữ liệu giữ nguyên so với v0.1. Xem persistence.txt.

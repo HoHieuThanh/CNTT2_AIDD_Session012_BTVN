@@ -22,5 +22,6 @@ Mở http://localhost:5191. Dữ liệu mặc định nằm ở `server/data.db`
 - [Plan](docs/plans/booking-cancellation.md)
 - [Nhật ký giao việc](docs/delegation-log.md)
 - [Bảng kiểm](docs/evidence/verification.md)
+- [Ảnh kiểm thử giao diện](docs/evidence/screenshots/README.md)
 - [Hướng dẫn triển khai](docs/deploy.md)
 - [Lịch sử phát hành](CHANGELOG.md)
